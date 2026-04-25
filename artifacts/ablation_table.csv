@@ -1,0 +1,4 @@
+Model,MAE,RMSE,SignAcc
+ElasticNet | own_only,0.02925,0.042,0.435
+ElasticNet | own + market,0.02925,0.042,0.435
+ElasticNet | own + mkt + sector,0.02925,0.042,0.435

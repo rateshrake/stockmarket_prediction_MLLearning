@@ -1,0 +1,7 @@
+Model,MAE,RMSE,SignAcc
+Naive (0),0.02905,0.0419,0.0
+Elastic Net,0.02925,0.042,0.435
+Random Forest,0.02899,0.04164,0.597
+Gradient Boosting,0.0281,0.04046,0.613
+SVR,0.03155,0.04349,0.565
+Ensemble (weighted),0.02871,0.04071,0.597
